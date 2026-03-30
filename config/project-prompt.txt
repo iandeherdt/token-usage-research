@@ -1,0 +1,13 @@
+Build a todo application with the following requirements:
+
+- Frontend: React with TypeScript
+- State management: React hooks (useState, useContext)
+- Storage: localStorage for persistence
+- Features:
+  - Add, edit, delete todos
+  - Mark todos as complete/incomplete
+  - Filter by status (all, active, completed)
+  - Clear all completed todos
+- Styling: CSS modules
+- No external UI libraries
+- Include a clean, responsive layout

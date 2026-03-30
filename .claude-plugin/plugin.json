@@ -1,0 +1,5 @@
+{
+  "name": "token-optimizer",
+  "version": "1.0.0",
+  "description": "Iteratively optimizes a 3-skill pipeline (architect, developer, evaluator) for minimal token usage while maintaining output quality. Uses the Ralph loop stop hook pattern."
+}
